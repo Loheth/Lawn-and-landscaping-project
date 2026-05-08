@@ -152,11 +152,10 @@ ul { list-style: none; }
 .nav__logo-img {
   width: 56px;
   height: 56px;
-  object-fit: contain;
+  object-fit: cover;
   border-radius: 50%;
   background: var(--white);
   border: 2px solid var(--gold);
-  padding: 3px;
 }
 .nav__logo-text {
   font-family: var(--font-display);
